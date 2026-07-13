@@ -1,0 +1,26 @@
+{
+  "name": "Demo Patient",
+  "age": 45,
+  "timeline": [
+    {
+      "date": "2024-03-12",
+      "type": "vitals",
+      "content": "Blood Pressure: 128/84"
+    },
+    {
+      "date": "2024-08-02",
+      "type": "vitals",
+      "content": "Blood Pressure: 142/90"
+    },
+    {
+      "date": "2024-10-15",
+      "type": "diagnosis",
+      "content": "Diagnosed with Type 2 Diabetes"
+    },
+    {
+      "date": "2025-01-05",
+      "type": "report",
+      "content": "MRI: Mild lumbar disc bulge"
+    }
+  ]
+}
