@@ -1,0 +1,96 @@
+# 🧠 Autism Detection Web App
+
+## 📌 Project Overview
+
+This project is a **Machine Learning-based Autism Detection Web Application** built using **Streamlit**.
+It predicts whether a person shows signs of Autism Spectrum Disorder (ASD) based on behavioral inputs.
+
+---
+
+## 🚀 Features
+
+* 🧾 User-friendly questionnaire interface
+* 🤖 ML model prediction (Autism / No Autism)
+* ⚡ Fast and interactive UI using Streamlit
+* 📊 Real-time result generation
+* 🌐 Deployed as a web application
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** Streamlit
+* **Backend:** Python
+* **Machine Learning:** Scikit-learn
+* **Libraries:** Pandas, NumPy, Joblib
+
+---
+
+## 📂 Project Structure
+
+```
+your_project/
+│── app.py              # Main Streamlit app
+│── model.pkl           # Trained ML model
+│── requirements.txt    # Dependencies
+│── README.md           # Project documentation
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the repository
+
+```
+git clone https://github.com/saivrk18/Autism_detection_app.git
+cd Autism_detectin_app
+```
+
+### 2️⃣ Install dependencies
+
+```
+pip install -r requirements.txt
+```
+
+### 3️⃣ Run the app
+
+```
+streamlit run app.py
+```
+
+---
+
+## 🌍 Live Demo
+
+👉 [Click here to view the app](https://autismdetectionapp-3dhh5j5j6pqmtwufalw5hz.streamlit.app/)
+
+---
+
+## 🎯 Use Case
+
+This application helps in:
+
+* Early screening of Autism traits
+* Supporting awareness and quick assessment
+* Educational and research purposes
+
+---
+
+## ⚠️ Disclaimer
+
+This is **not a medical diagnosis tool**.
+It is only for educational and research purposes.
+
+---
+
+## 👨‍💻 Author
+
+**Kakarla Sai Vrk**
+B.Tech CSE-IoT Student
+
+---
+
+## ⭐ Acknowledgement
+
+Thanks to open-source libraries and datasets used in this project.
